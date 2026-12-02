@@ -1,0 +1,7 @@
+file,windows,attack_windows,TP,FP,FN,TN,detection_rate,false_positive_rate
+NEW_4FINAL_attack_output.csv,52,30,29,1,1,21,0.9667,0.0455
+NEW_4_2FINAL_attack_output.csv,50,24,24,1,0,25,1.0,0.0385
+NEW_4_3FINAL_attack_output.csv,50,24,24,0,0,26,1.0,0.0
+NEW_4FINAL_victim_output.csv,51,0,0,0,0,51,,0.0
+NEW_4_2FINAL_victim_output.csv,50,0,0,0,0,50,,0.0
+NEW_4_3FINAL_victim_output.csv,50,0,0,0,0,50,,0.0
